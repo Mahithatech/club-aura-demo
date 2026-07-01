@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club Aura Demo Website Concept</title>
+  <meta name="description" content="Premium demo website concept for Club Aura Bangalore with reservation, menu, gallery, events, reviews and WhatsApp enquiry." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="logo">CLUB <span>AURA</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navMenu">
+      <a href="#menu">Menu</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <p class="pill">Demo website concept for presentation</p>
+        <h1>Rooftop Nights. Live Music. Great Food.</h1>
+        <p class="hero-text">A premium website concept for Club Aura to increase table reservations, WhatsApp enquiries, event bookings and menu discovery.</p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn primary">Reserve a Table</a>
+          <a href="#menu" class="btn outline">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>4.3</strong><span>Google Rating</span></div>
+      <div><strong>323+</strong><span>Reviews</span></div>
+      <div><strong>10K+</strong><span>Instagram Followers</span></div>
+      <div><strong>1 AM</strong><span>Late Night Vibes</span></div>
+    </section>
+
+    <section class="section reveal">
+      <p class="section-tag">Business Solution</p>
+      <h2>Why this website is useful for Club Aura</h2>
+      <div class="features-grid">
+        <article>🍽️ <h3>Menu Discovery</h3><p>Customers can view food, drinks and highlights before visiting.</p></article>
+        <article>📲 <h3>WhatsApp Reservations</h3><p>Every booking button sends users directly to WhatsApp.</p></article>
+        <article>🎵 <h3>Event Promotion</h3><p>Live music, DJ nights and rooftop events can be promoted clearly.</p></article>
+        <article>📍 <h3>Directions</h3><p>Quick access to Google Maps, call and Instagram from one place.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark reveal" id="menu">
+      <p class="section-tag">Menu Highlights</p>
+      <h2>Food & Drinks Customers Search For</h2>
+      <div class="menu-grid">
+        <article><h3>Cold Coffee</h3><p>Refreshing cafe-style beverage.</p><span>Mocktails & Beverages</span></article>
+        <article><h3>Mushroom Noodles</h3><p>Indo-Chinese favourite for groups.</p><span>Chinese</span></article>
+        <article><h3>Mushroom Manchurian</h3><p>Crispy, spicy and perfect for sharing.</p><span>Starters</span></article>
+        <article><h3>Veg Loaded Pizza</h3><p>Cheesy loaded pizza for rooftop evenings.</p><span>Pizza</span></article>
+        <article><h3>Small Plates</h3><p>Quick bites for parties and casual hangouts.</p><span>Bar Bites</span></article>
+        <article><h3>Signature Drinks</h3><p>Perfect for nightlife and celebrations.</p><span>Beverages</span></article>
+      </div>
+      <p class="note">Menu items are based on public listing highlights and can be replaced with official menu data.</p>
+    </section>
+
+    <section class="section reveal" id="events">
+      <p class="section-tag">Events</p>
+      <h2>Promote Every Night Better</h2>
+      <div class="event-grid">
+        <article><h3>Friday DJ Night</h3><p>Nonstop music and rooftop party vibe.</p><a href="#reserve" class="btn small">Book Table</a></article>
+        <article><h3>Saturday Live Music</h3><p>Outdoor seating, food and live entertainment.</p><a href="#reserve" class="btn small">Reserve Now</a></article>
+        <article><h3>Group Celebrations</h3><p>Birthdays, friends night out and weekend plans.</p><a href="#reserve" class="btn small">Enquire</a></article>
+      </div>
+    </section>
+
+    <section class="section dark reveal" id="gallery">
+      <p class="section-tag">Gallery</p>
+      <h2>Rooftop Lounge Atmosphere</h2>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80" alt="Pub ambience" />
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Restaurant seating" />
+        <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=900&q=80" alt="Live music" />
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80" alt="Drinks" />
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="section-tag">Reviews</p>
+      <h2>Trust Signals</h2>
+      <div class="review-card">
+        <h3>⭐ 4.3 Google Rating · 323 Reviews</h3>
+        <p>“A bit loud music otherwise it is really nice place to hang out.”</p>
+        <span>Public Google review highlight</span>
+      </div>
+    </section>
+
+    <section class="section dark reveal" id="reserve">
+      <p class="section-tag">Reservation</p>
+      <h2>Reserve a Table on WhatsApp</h2>
+      <form class="reserve-form" onsubmit="reserveTable(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <input type="date" id="date" required />
+        <input type="time" id="time" required />
+        <select id="guests" required>
+          <option value="">Number of Guests</option>
+          <option>2 Guests</option>
+          <option>4 Guests</option>
+          <option>6 Guests</option>
+          <option>8+ Guests</option>
+        </select>
+        <button type="submit">Send Reservation Request</button>
+      </form>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <p class="section-tag">Contact</p>
+      <h2>Club Aura, Yelahanka</h2>
+      <p>Near Gantiganahalli, Bengaluru, Karnataka 560119</p>
+      <div class="contact-actions">
+        <a class="btn primary" href="tel:06360246299">Call Now</a>
+        <a class="btn outline" href="https://www.google.com/maps/search/Club+Aura+Gantiganahalli+Bengaluru" target="_blank">Get Directions</a>
+        <a class="btn outline" href="https://www.instagram.com/clubaurabangalore/" target="_blank">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h3>Club Aura Demo</h3>
+    <p>This is a demo website concept created only for presentation. It is not the official website.</p>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/916360246299?text=Hi%20Club%20Aura%2C%20I%20would%20like%20to%20reserve%20a%20table." target="_blank">WhatsApp</a>
+  <script src="main.js"></script>
+</body>
+</html>
